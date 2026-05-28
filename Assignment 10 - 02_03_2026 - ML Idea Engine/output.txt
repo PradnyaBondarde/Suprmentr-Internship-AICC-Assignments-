@@ -1,0 +1,27 @@
+Machine Learning Problem Ideas
+
+       Domain                       ML Problem  \
+0     College   Student Performance Prediction   
+1     College            Attendance Prediction   
+2  Healthcare               Disease Prediction   
+3  Healthcare  Hospital Readmission Prediction   
+4    Shopping    Product Recommendation System   
+5    Shopping     Customer Purchase Prediction   
+
+                                               Input  \
+0  Study hours, attendance, assignment scores, pr...   
+1  Past attendance records, timetable, student en...   
+2  Patient symptoms, age, medical history, test r...   
+3  Patient history, previous admissions, treatmen...   
+4  User browsing history, previous purchases, pro...   
+5  Customer demographics, past purchases, browsin...   
+
+                                           Output  
+0    Predicted student grade or performance level  
+1  Likelihood of student attending future classes  
+2                Predicted disease or health risk  
+3              Probability of patient readmission  
+4           Recommended products for the customer  
+5  Probability that a customer will buy a product  
+
+ML ideas saved to ml_ideas.csv

@@ -1,0 +1,82 @@
+Observation:
+Strong prompts generate more detailed, structured, and relevant responses compared to weak prompts.
+
+==============================
+Task: Resume Generation
+
+Weak Prompt Output:
+Here is a basic resume:
+Name: John Doe
+Skills: Computer knowledge
+Experience: Fresher
+
+Strong Prompt Output:
+Name: John Doe
+
+Objective:
+Motivated Computer Science student with strong skills in Python, Java, and Machine Learning, seeking opportunities to apply technical knowledge.
+
+Education:
+Bachelor of Technology in Computer Science
+
+Projects:
+- Machine Learning Model for Predicting Trends
+- Web Application using Python
+
+Technical Skills:
+- Programming: Python, Java
+- Technologies: Machine Learning, Data Analysis
+
+Internships:
+- Software Development Intern at XYZ Company
+
+
+==============================
+Task: Business Idea
+
+Weak Prompt Output:
+You can start a food business or a clothing business.
+
+Strong Prompt Output:
+Business Idea: Eco-Friendly Packaging Solutions
+
+Problem:
+Increasing plastic waste is causing environmental damage.
+
+Solution:
+Provide biodegradable and reusable packaging materials for small businesses and e-commerce platforms.
+
+Target Audience:
+Small businesses, online sellers, and environmentally conscious consumers.
+
+Revenue Model:
+Subscription plans, bulk orders, and partnerships with businesses.
+
+
+==============================
+Task: Study Plan
+
+Weak Prompt Output:
+Study daily and practice problems.
+
+Strong Prompt Output:
+30-Day Study Plan for Data Structures and Algorithms:
+
+Day 1-5: Basics of Arrays and Strings
+Day 6-10: Linked Lists
+Day 11-15: Stacks and Queues
+Day 16-20: Trees and Binary Trees
+Day 21-25: Graphs and Traversal Algorithms
+Day 26-28: Dynamic Programming Basics
+Day 29: Revision of all topics
+Day 30: Mock Test and Practice
+
+
+==============================
+Task: Content Writing
+
+Weak Prompt Output:
+Artificial Intelligence is a technology used in many fields.
+
+Strong Prompt Output:
+Artificial Intelligence (AI) is a technology that enables machines to perform tasks that typically require human intelligence. It is used in everyday applications such as voice assistants, recommendation systems, and self-driving cars. AI helps improve efficiency, automate repetitive tasks, and provide intelligent solutions across industries like healthcare, education, and business. For example, AI can help doctors diagnose diseases and assist students in personalized learning. As technology continues to evolve, AI is becoming an essential part of modern life.

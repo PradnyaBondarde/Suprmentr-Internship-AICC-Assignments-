@@ -1,0 +1,13 @@
+----- Student Report -----
+
+Student1: Day1 = 85, Day2 = 90, Average = 87.5, Grade = A
+Student2: Day1 = 78, Day2 = 88, Average = 83.0, Grade = A
+Student3: Day1 = 92, Day2 = 95, Average = 93.5, Grade = A+
+Student4: Day1 = 70, Day2 = 75, Average = 72.5, Grade = B
+Student5: Day1 = 88, Day2 = 84, Average = 86.0, Grade = A
+
+----- Results -----
+Day 1 Class Average: 82.6
+Day 2 Class Average: 86.4
+Overall Class Average: 84.5
+Overall Topper: Student3

@@ -1,0 +1,11 @@
+Movie Dataset:
+     Movie  Action  Romance
+0  Movie_A       9        1
+1  Movie_B       8        2
+2  Movie_C       2        8
+3  Movie_D       3        7
+4  Movie_E       7        3
+
+Movies similar to Movie_A :
+Movie_B
+Movie_E

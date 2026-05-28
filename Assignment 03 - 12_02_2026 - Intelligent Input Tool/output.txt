@@ -1,0 +1,16 @@
+
+🎮 Welcome to the 'Know Your Stage' Game!
+Answer a few questions and discover your life stage!
+
+Enter your name: pradnya
+Enter your age: 22
+Enter your favorite hobby: reading
+
+Analyzing your details...
+
+🎉 Hello pradnya!
+You are 22 years old and you enjoy reading.
+You belong to the Adult stage of life.
+Focus on your goals and build your future!
+
+Thanks for playing the game!

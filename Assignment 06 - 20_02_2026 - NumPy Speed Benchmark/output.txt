@@ -1,0 +1,4 @@
+
+
+Python List Execution Time: 0.08482909202575684
+NumPy Array Execution Time: 0.0058329105377197266

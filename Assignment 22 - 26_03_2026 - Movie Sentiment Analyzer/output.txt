@@ -1,0 +1,14 @@
+Review: The movie was fantastic
+Predicted Sentiment: Positive
+
+Review: I did not enjoy the film
+Predicted Sentiment: Negative
+
+Review: It was a great experience
+Predicted Sentiment: Positive
+
+Review: The movie was boring
+Predicted Sentiment: Positive
+
+Review: Absolutely wonderful movie
+Predicted Sentiment: Positive

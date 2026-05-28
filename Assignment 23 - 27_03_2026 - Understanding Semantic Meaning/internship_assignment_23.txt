@@ -1,0 +1,30 @@
+Assignment (27/03/2026)
+
+Assignment Name : Semantic Meaning
+Description : Find 5 word pairs and explain semantic similarity.
+
+
+Word Pairs with Semantic Similarity
+1. Car – Automobile
+
+These two words have almost identical meanings and are considered synonyms. Both refer to a four-wheeled vehicle used for transportation. Hence, they have high semantic similarity.
+
+2. Big – Large
+
+“Big” and “Large” both describe size and are often used interchangeably. They convey the same idea, so their semantic similarity is very high.
+
+3. Happy – Joyful
+
+Both words represent positive emotions. While “joyful” may express a stronger feeling than “happy,” they are still closely related, showing strong semantic similarity.
+
+4. Teacher – Professor
+
+These words are related but not identical. A teacher is a general term for someone who teaches, while a professor is a specific type of teacher in higher education. Hence, they have moderate semantic similarity.
+
+5. Dog – Animal
+
+A dog is a type of animal, so this is a hierarchical relationship (hypernym–hyponym). Their meanings are related, but not identical, resulting in partial semantic similarity.
+
+Conclusion
+
+Semantic similarity measures how closely related the meanings of words are. Words with similar meanings (synonyms) have high similarity, while words with broader or hierarchical relationships show moderate similarity. This concept is important in Natural Language Processing for understanding context and meaning in text.

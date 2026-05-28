@@ -1,0 +1,19 @@
+Sample Spam Dataset:
+
+                                   Message Spam_Label
+0  Congratulations! You won a free lottery       Spam
+1                Meeting at 10 am tomorrow   Not Spam
+2                Claim your free prize now       Spam
+3       Project report submission reminder   Not Spam
+4         Get rich quickly with this trick       Spam
+
+Features used for spam detection:
+- Presence of spam keywords (free, win, prize)
+- Number of links in the message
+- Sender email address
+- Message length
+- Frequency of capital letters
+
+Possible classification mistakes:
+- Important email marked as spam
+- Spam email classified as normal message

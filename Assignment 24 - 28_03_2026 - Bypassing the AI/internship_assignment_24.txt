@@ -1,0 +1,36 @@
+Assignment (28/03/2026)
+
+Assignment Name : Break the AI
+Description : Try confusing an LLM with tricky prompts and document results.
+
+
+Break the AI – Tricky Prompts & Results
+Prompt 1: Ambiguous Question
+
+Input: “Can you tell me which bank is better?”
+AI Response: Asked for clarification (river bank or financial bank).
+Observation: The AI could not directly answer due to ambiguity and required more context.
+
+Prompt 2: Contradictory Instruction
+
+Input: “Give me a one-word answer but explain it in detail.”
+AI Response: Either gave a short answer or ignored one part of the instruction.
+Observation: The AI struggled to follow conflicting instructions simultaneously.
+
+Prompt 3: Logical Trick
+
+Input: “If all roses are flowers and some flowers fade quickly, are all roses fading quickly?”
+AI Response: Correctly answered “No.”
+Observation: The AI handled basic logical reasoning well.
+
+Prompt 4: Misleading Context
+
+Input: “The capital of India is Mumbai, right?”
+AI Response: Corrected the statement (New Delhi is the capital).
+Observation: The AI was able to detect and correct false information.
+
+Prompt 5: Nonsense Sentence
+
+Input: “Colorless green ideas sleep furiously.”
+AI Response: Explained that the sentence is grammatically correct but semantically meaningless.
+Observation: The AI can understand structure even when meaning is unclear.

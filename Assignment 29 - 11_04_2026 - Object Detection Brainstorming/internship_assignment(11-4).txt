@@ -1,0 +1,65 @@
+Assignment (11/04/2026)
+
+Assignment Name : Detection Brainstorm
+Description : List 5 uses of face/object detection and design one solution.
+
+Detection Brainstorm
+
+Introduction:
+Face and object detection are important areas of computer vision that enable machines to identify and locate objects or human faces in images and videos. These technologies are widely used in modern applications to improve automation, security, and user experience. In this assignment, different real-world applications of detection systems are explored, and a practical solution is designed.
+
+Five Uses of Face/Object Detection:
+
+Face Recognition for Attendance Systems:
+Face detection systems are used in schools and offices to automatically mark attendance. The system captures images, detects faces, and matches them with stored data. This reduces manual work, prevents proxy attendance, and improves accuracy.
+Security and Surveillance Systems:
+Face and object detection are used in CCTV cameras to monitor activities and detect suspicious behavior. These systems can identify unknown individuals, detect unusual activities, and send alerts for security purposes.
+Self-Driving Cars (Autonomous Vehicles):
+Object detection helps self-driving cars identify pedestrians, vehicles, traffic signals, and obstacles. This allows the vehicle to make real-time decisions and ensures safe navigation.
+Healthcare and Patient Monitoring:
+In healthcare, detection systems are used to monitor patients, detect falls, and analyze facial expressions to understand patient conditions. It helps improve patient care and safety.
+Retail and Smart Shopping Systems:
+Object detection is used in retail stores to track products, manage inventory, and analyze customer behavior. It helps in automatic billing and improving customer experience.
+
+Designed Solution: Smart Classroom Attendance System using Face Detection
+
+Problem Statement:
+Traditional attendance systems are time-consuming, prone to errors, and allow proxy attendance. There is a need for an automated and reliable system.
+
+Proposed Solution:
+A smart attendance system that uses face detection and recognition to automatically mark student attendance in real time.
+
+System Workflow:
+
+A camera captures live video in the classroom.
+The system detects faces in each frame.
+Detected faces are matched with stored student data.
+If a match is found, attendance is marked automatically.
+The data is stored in a database for future use.
+
+Key Features:
+
+Real-time face detection and recognition
+Automatic attendance marking
+High accuracy and reliability
+Reduces manual effort
+
+Technologies Used:
+
+Python
+OpenCV
+Face Recognition algorithms
+Database (SQLite/MySQL)
+
+Advantages:
+
+Saves time
+Prevents fake attendance
+Fully automated system
+Scalable for large groups
+
+Limitations:
+
+Requires proper lighting
+May face issues with masks or occlusions
+Needs initial setup

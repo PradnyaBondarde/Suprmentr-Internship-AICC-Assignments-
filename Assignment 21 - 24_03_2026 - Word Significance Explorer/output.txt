@@ -1,0 +1,35 @@
+
+Document 1 Top Words:
+intelligence
+learning
+artificial
+transforming
+machine
+
+Document 2 Top Words:
+environment
+increases
+change
+temperature
+warming
+
+Document 3 Top Words:
+like
+popular
+cricket
+sports
+worldwide
+
+Document 4 Top Words:
+advancements
+ai
+automation
+science
+include
+
+Document 5 Top Words:
+good
+for
+fitness
+important
+health

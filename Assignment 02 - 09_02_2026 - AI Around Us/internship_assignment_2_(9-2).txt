@@ -1,0 +1,43 @@
+Assignment Date: 09/02/2026
+Assignment Name: AI Around Me
+Description: List 10 real-life AI applications you use daily and explain how ML might work behind each in 1–2 lines.
+________________________________________
+1. Google Search – Google
+I use Google daily to search for information. Machine Learning ranks search results by analyzing keywords, user behavior, and past search patterns to show the most relevant pages.
+2. YouTube Recommendations – YouTube
+YouTube suggests videos based on my watch history and likes. ML models like collaborative filtering and deep learning predict what content I am most likely to watch next.
+3. Instagram Feed – Instagram
+Instagram shows posts and reels based on my interactions. ML analyzes my activity (likes, comments, watch time) to personalize my feed using recommendation algorithms.
+4. Gmail Spam Filter – Gmail
+Gmail automatically detects spam emails. ML models are trained on millions of emails to classify messages as spam or not using text classification techniques.
+5. Google Maps Navigation – Google Maps
+I use Google Maps for directions and traffic updates. ML predicts traffic conditions by analyzing real-time user location data and historical traffic patterns.
+6. Amazon Shopping – Amazon
+Amazon recommends products based on my searches and purchases. ML uses recommendation systems and user similarity models to suggest relevant items.
+7. Netflix Recommendations – Netflix
+Netflix suggests movies and series according to my viewing history. ML algorithms analyze viewing patterns and ratings to personalize content suggestions.
+8. Face Unlock on Smartphone
+I use face unlock to access my phone. ML-based facial recognition models detect and match my facial features with stored data using computer vision techniques.
+9. Voice Assistant – Google Assistant
+I use Google Assistant to set reminders and search by voice. ML models like speech recognition and natural language processing convert voice to text and understand my commands.
+10. Online Payment Fraud Detection – PhonePe
+While making payments through PhonePe, AI detects suspicious transactions. ML models analyze transaction patterns and flag unusual activities to prevent fraud.
+________________________________________
+Conclusion:
+From searching information and watching videos to navigation and online payments, Artificial Intelligence and Machine Learning are deeply integrated into my daily life. Most of these applications use data-driven models such as classification, recommendation systems, natural language processing, and computer vision to improve user experience and security.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
